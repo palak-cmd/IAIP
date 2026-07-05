@@ -101,9 +101,9 @@ Through these internship projects, I gained practical experience in:
 - Event Handling
 - File Organization
 
+# ⭐ Acknowledgements
+I sincerely thank Intern Alpha for providing this internship opportunity and helping me gain practical experience in Python programming through real-world projects.
+
 # 👨‍💻 Author
 
 **Palak Chugh**
-
-# ⭐ Acknowledgements
-I sincerely thank Intern Alpha for providing this internship opportunity and helping me gain practical experience in Python programming through real-world projects.
